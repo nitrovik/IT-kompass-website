@@ -33,12 +33,12 @@ export type Service = {
 };
 
 /*
-  Av/på for hele tjenestedelen. Eieren ba om at den tas ned inntil videre (november 2026).
+  Av/på for hele tjenestedelen. Var av fra november til desember 2026 etter ønske fra eieren, nå på igjen.
   Når false: «Tjenester» er borte fra menyen, /tjenester og alle tjenestesidene gir «finnes ikke»,
   de er ute av sitemap, og knappene «Se hva vi gjør» og «Utforsk tjenestene» vises ikke.
   Sett til true for å få alt tilbake slik det var.
 */
-export const SERVICES_ENABLED = false;
+export const SERVICES_ENABLED = true;
 
 export const services: Service[] = [
   {
