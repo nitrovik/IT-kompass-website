@@ -60,6 +60,11 @@ The services list is no longer on the homepage (owner's request, October 2026): 
 - Content in `content/services.ts` (built on the site's earlier approved service texts, written per `SKRIVEREGLER.md`; no prices, guarantees, platforms or customers). Each page: hero with breadcrumbs and its own line drawing (`components/service/service-art.tsx`), «Dette gjør vi» in one of two layouts (`index`: columns under a fiber line; `split`: sticky heading and list; no 01–04 numbering, removed by the owner October 2026), «Dette får dere», «Typiske behov» with its own heading, the contact section with the form's category preselected, and related services. Service JSON-LD and breadcrumbs JSON-LD; every page in the sitemap.
 - Mobile/fixed-line telephony and the switchboard are one page, as the services are described today. Split them only if the owner provides content.
 
+## Terms pages (avtalevilkår, December 2026)
+- `/avtalevilkar/[slug]/[version]` (`app/avtalevilkar/[slug]/[version]/page.tsx`, content in `content/terms.ts`), today `/avtalevilkar/nettside-og-drift/v1`. Customers reach it only through the link in the signed offer: not in the menu, footer or sitemap, `noindex, nofollow` (meta tag and `X-Robots-Tag` header in `next.config.ts`), and `/avtalevilkar` and unknown versions return 404.
+- The text is IT Kompass AS's own contract terms, published word for word from the owner's Word document; never rewrite it (`SKRIVEREGLER.md` does not apply to it). A published version never changes, because signed offers refer to it: new terms are added as a new version (`v2` …) and the old one stays.
+- Same layout as /personvern (contents list + sections); print hides header, footer, contents list and the chat button.
+
 ## Content rules
 Never invent:
 - phone number
