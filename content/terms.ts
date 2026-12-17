@@ -321,6 +321,18 @@ export const termsDocuments: TermsDocument[] = [
             kind: "clause",
             num: "6.5",
             text: "Har Kunden ikke levert det Leverandøren trenger innen 3 måneder etter at Avtalen er inngått, kan Leverandøren fakturere etableringskostnaden og lansere nettsiden med det materialet som foreligger. Bindingstiden løper da fra denne Lanseringen."
+          },
+          {
+            kind: "clause",
+            num: "6.6",
+            text: "Leverandøren kan skrive, oversette eller bearbeide tekster, bilder og annet innhold til nettsiden. Slikt innhold er forslag til Kunden har godkjent det. Kunden skal før godkjenning kontrollere at innholdet er riktig, fullstendig og lovlig, særlig opplysninger om priser, produkter, tjenester, kunder, samarbeidspartnere, resultater og regelverk. Innholdet regnes som godkjent senest ved Lansering, jf. punkt 7.2. Godkjent innhold regnes som Kundens materiale etter punkt 9.1, og Leverandøren er ikke ansvarlig for feil eller mangler i det.",
+            title: "Tekster og annet innhold."
+          },
+          {
+            kind: "clause",
+            num: "6.7",
+            text: "Leverandøren kan bruke verktøy basert på kunstig intelligens (KI) som hjelpemiddel i arbeidet, for eksempel til tekster, bilder, oversettelser og programkode. Leverandøren går gjennom det som lages med KI, men garanterer ikke at tekster, bilder og annet innhold er korrekt eller fullstendig. Slikt innhold følger punkt 6.6. For programkode gjelder de vanlige reglene om feil i punkt 7. Leverandøren legger ikke personopplysninger eller fortrolige opplysninger fra Kunden inn i KI-verktøy som bruker opplysningene til å trene sine modeller.",
+            title: "Bruk av kunstig intelligens."
           }
         ]
       },
