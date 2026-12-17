@@ -192,8 +192,22 @@ export const termsDocuments: TermsDocument[] = [
           {
             kind: "clause",
             num: "4.4",
-            text: "Sier Kunden opp Avtalen etter punkt 4.3, skal Kunden betale et bruddgebyr lik månedsprisen for resten av Bindingstiden, regnet fra opphøret. Sier Kunden opp før Lansering, er bruddgebyret månedsprisen for hele Bindingstiden, og etableringskostnaden forfaller i tillegg i sin helhet. Forskuddsbetalt vederlag for tiden etter opphøret trekkes fra. Bruddgebyret forfaller ved opphør. Det er et forhåndsavtalt vederlag for Leverandørens tap ved tidlig avslutning, og Leverandøren kan ikke i tillegg kreve erstatning for det samme tapet. Når bruddgebyret og alt annet forfalt vederlag er betalt, får Kunden rettighetene etter punkt 9.2 som om hele vederlaget for Bindingstiden var betalt.",
+            text: "Sier Kunden opp Avtalen etter punkt 4.3, betaler Kunden et bruddgebyr som bare består av:",
             title: "Bruddgebyr."
+          },
+          {
+            kind: "item",
+            label: "a.",
+            text: "månedsprisen for resten av Bindingstiden, regnet fra opphøret. Sier Kunden opp før Lansering, er dette hele Bindingstiden, og"
+          },
+          {
+            kind: "item",
+            label: "b.",
+            text: "etableringskostnaden, så langt den ikke allerede er betalt."
+          },
+          {
+            kind: "p",
+            text: "Utover bruddgebyret betaler Kunden bare vederlag for tiden frem til opphøret. Forskuddsbetalt vederlag for tiden etter opphøret trekkes fra bruddgebyret. Bruddgebyret forfaller ved opphør. Det er et forhåndsavtalt vederlag for Leverandørens tap ved tidlig avslutning, og Leverandøren kan ikke i tillegg kreve erstatning for det samme tapet. Når bruddgebyret og alt annet forfalt vederlag er betalt, får Kunden rettighetene etter punkt 9.2 som om hele vederlaget for Bindingstiden var betalt."
           },
           {
             kind: "clause",
