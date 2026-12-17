@@ -17,6 +17,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/brand/:path*", headers: cache },
       { source: "/partners/:path*", headers: cache },
+      // Avtalevilkårene skal bare nås via lenken i tilbudet, aldri via søkemotorer
+      { source: "/avtalevilkar/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
     ];
   },
   async redirects() {
