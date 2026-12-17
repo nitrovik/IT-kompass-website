@@ -584,20 +584,6 @@ textarea.form-input { min-height: 150px; resize: vertical; }
   .hero-actions .btn { width: 100%; }
   .hero-art { min-height: 300px; }
 }
-
-/* ---------- Avtalevilkår (/avtalevilkar/…) ---------- */
-.terms-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px; margin: 0; padding: 22px 24px; border: 1px solid var(--line); border-radius: 3px; background: #f4f8fc; }
-.terms-meta dt { font-size: .68rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
-.terms-meta dd { margin: 4px 0 0; font-size: .95rem; color: var(--ink); }
-.terms-clause, .terms-p, .terms-def, .terms-item { margin: 16px 0 0; font-size: 1rem; line-height: 1.75; color: var(--muted); }
-.terms-item { margin-top: 10px; padding-left: 28px; text-indent: -28px; }
-.terms-clause strong, .terms-def strong { font-weight: 650; color: var(--ink); }
-.terms-num { display: inline-block; min-width: 28px; font-weight: 650; color: var(--ink); text-indent: 0; }
-@media (max-width: 760px) { .terms-meta { grid-template-columns: 1fr; } }
-@media print {
-  .site-header, .site-footer, .terms-toc, #itk-chat-root, .skip-link { display: none !important; }
-  .terms-meta { background: none; }
-}
 }
 
 /* ---------- Redusert bevegelse ---------- */
