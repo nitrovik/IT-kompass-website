@@ -707,7 +707,7 @@ export const termsDocuments: TermsDocument[] = [
             {
               kind: "clause",
               num: "4.1",
-              text: "Leverandøren behandler personopplysningene bare etter Kundens dokumenterte instrukser. Tjenesteavtalen og denne avtalen er Kundens fullstendige instruks. Nye eller endrede instrukser må være skriftlige, og arbeid de fører med seg, faktureres etter timeprisen i Tjenesteavtalen."
+              text: "Leverandøren behandler personopplysningene bare etter Kundens dokumenterte instrukser. Leverandøren kan likevel behandle opplysningene når lov krever det, og skal da varsle Kunden om kravet før behandlingen, med mindre loven forbyr slik varsling. Tjenesteavtalen og denne avtalen er Kundens fullstendige instruks. Nye eller endrede instrukser må være skriftlige, og arbeid de fører med seg, faktureres etter timeprisen i Tjenesteavtalen."
             },
             {
               kind: "clause",
