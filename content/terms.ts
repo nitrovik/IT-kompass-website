@@ -2,7 +2,9 @@
   Avtalevilkår som tilbudene lenker til, for eksempel /avtalevilkar/nettside-og-drift/v1.
   Sidene står ikke i menyen, sitemap eller søkemotorer; kunden finner dem via lenken i tilbudet.
 
-  Teksten er IT Kompass AS sine egne vilkår, publisert ord for ord. Skriv den ikke om.
+  Teksten er IT Kompass AS sine egne vilkår og databehandleravtale, publisert ord for ord.
+  Skriv den ikke om. Databehandleravtalen er gjort generell for alle nettsidekunder: kundens navn og
+  mottakeradresse vises til i tilbudet i stedet for å fylles ut.
   En publisert versjon endres aldri, fordi signerte avtaler viser til den. Nye vilkår legges
   til som en ny versjon (v2 osv.) i listen under, og den gamle blir liggende.
 */
@@ -20,6 +22,8 @@ export type TermsDocument = {
   versionLabel: string;
   meta: { label: string; value: string }[];
   sections: TermsSection[];
+  // Databehandleravtalen, publisert på samme side under vilkårene
+  appendix?: { title: string; intro: string; sections: TermsSection[] };
 };
 
 export const termsDocuments: TermsDocument[] = [
@@ -623,7 +627,258 @@ export const termsDocuments: TermsDocument[] = [
           }
         ]
       }
-    ]
+    ],
+    appendix: {
+      title: "Databehandleravtale",
+      intro: "Avtale om IT Kompass AS sin behandling av personopplysninger på vegne av kunden, jf. personvernforordningen artikkel 28.",
+      sections: [
+        {
+          num: "1",
+          title: "Partene",
+          blocks: [
+            {
+              kind: "def",
+              term: "Behandlingsansvarlig",
+              text: "kunden som har akseptert Leverandørens tilbud, slik kunden er angitt i tilbudet (heretter «Kunden»)."
+            },
+            {
+              kind: "def",
+              term: "Databehandler",
+              text: "IT Kompass AS, org.nr. 937 441 614, Tuftveien 105, 3074 Sande i Vestfold (heretter «Leverandøren»)."
+            }
+          ]
+        },
+        {
+          num: "2",
+          title: "Bakgrunn og formål",
+          blocks: [
+            {
+              kind: "clause",
+              num: "2.1",
+              text: "Leverandøren behandler personopplysninger på vegne av Kunden når Leverandøren hoster og drifter Kundens nettside etter avtalen mellom partene om nettside og drift, som består av Leverandørens tilbud og Vilkår for nettside og drift (heretter «Tjenesteavtalen»). Denne avtalen oppfyller kravene i personvernforordningen (GDPR) artikkel 28."
+            },
+            {
+              kind: "clause",
+              num: "2.2",
+              text: "Behandlingen gjelder hosting og drift av Kundens nettside, og mottak og videresending av henvendelser fra kontaktskjemaet til mottakeradressen som står i tilbudet. Leverandøren lagrer nettsiden og tekniske logger, tar sikkerhetskopi, kontrollerer skjemainnsendinger mot misbruk og sender dem videre på e-post."
+            },
+            {
+              kind: "clause",
+              num: "2.3",
+              text: "De registrerte er besøkende på nettsiden og personer som sender inn kontaktskjemaet. Opplysningene er det de registrerte fyller inn i skjemaet, som navn, kontaktopplysninger og melding, og tekniske opplysninger som IP-adresse og tidspunkt."
+            },
+            {
+              kind: "clause",
+              num: "2.4",
+              text: "Leverandøren bruker henvendelsene bare til å sende dem videre til Kunden. Kopier som blir liggende hos Leverandøren eller underdatabehandlerne, for eksempel i logger, e-posttjenesten eller sikkerhetskopier, slettes etter tjenestenes faste frister, og senest etter punkt 11 når avtalen opphører."
+            },
+            {
+              kind: "clause",
+              num: "2.5",
+              text: "Ved motstrid går denne avtalen foran Tjenesteavtalen i spørsmål om behandling av personopplysninger. Ellers gjelder Tjenesteavtalen, også om ansvar, lovvalg og verneting."
+            }
+          ]
+        },
+        {
+          num: "3",
+          title: "Kundens plikter",
+          blocks: [
+            {
+              kind: "clause",
+              num: "3.1",
+              text: "Kunden er behandlingsansvarlig og avgjør formålet med behandlingen. Kunden har ansvar for at behandlingen har lovlig grunnlag, for at de registrerte får informasjon (blant annet i personvernerklæringen), og for hvordan henvendelsene brukes og oppbevares etter at de er mottatt hos Kunden."
+            },
+            {
+              kind: "clause",
+              num: "3.2",
+              text: "Kunden skal ikke be om, eller legge opp skjemaet til å samle inn, særlige kategorier av personopplysninger (GDPR artikkel 9) eller opplysninger om straffbare forhold, uten skriftlig avtale med Leverandøren."
+            },
+            {
+              kind: "clause",
+              num: "3.3",
+              text: "Kunden holder Leverandøren skadesløs for krav fra registrerte og andre tredjeparter som skyldes at Kunden ikke har oppfylt pliktene i punkt 3."
+            }
+          ]
+        },
+        {
+          num: "4",
+          title: "Leverandørens plikter",
+          blocks: [
+            {
+              kind: "clause",
+              num: "4.1",
+              text: "Leverandøren behandler personopplysningene bare etter Kundens dokumenterte instrukser. Leverandøren kan likevel behandle opplysningene når lov krever det, og skal da varsle Kunden om kravet før behandlingen, med mindre loven forbyr slik varsling. Tjenesteavtalen og denne avtalen er Kundens fullstendige instruks. Nye eller endrede instrukser må være skriftlige, og arbeid de fører med seg, faktureres etter timeprisen i Tjenesteavtalen."
+            },
+            {
+              kind: "clause",
+              num: "4.2",
+              text: "Mener Leverandøren at en instruks er i strid med personvernregelverket, skal Leverandøren si fra til Kunden straks."
+            },
+            {
+              kind: "clause",
+              num: "4.3",
+              text: "Alle som behandler personopplysningene for Leverandøren, har taushetsplikt."
+            },
+            {
+              kind: "clause",
+              num: "4.4",
+              text: "Leverandøren bistår Kunden, så langt det er rimelig og ut fra hvilke opplysninger Leverandøren har, med å svare på krav fra de registrerte og med å oppfylle pliktene i GDPR artikkel 32 til 36. Bistand utover det som følger av vanlig drift, faktureres etter timeprisen i Tjenesteavtalen."
+            }
+          ]
+        },
+        {
+          num: "5",
+          title: "Tilgang",
+          blocks: [
+            {
+              kind: "clause",
+              num: "5.1",
+              text: "Bare personer hos Leverandøren som trenger det for drift, feilsøking eller sikkerhet, har tilgang til systemene der personopplysningene behandles. Tilgangen fjernes når behovet faller bort."
+            },
+            {
+              kind: "clause",
+              num: "5.2",
+              text: "Leverandøren leser ikke innholdet i henvendelser, med mindre det trengs for feilsøking, for å håndtere et sikkerhetsbrudd eller fordi Kunden ber om det."
+            },
+            {
+              kind: "clause",
+              num: "5.3",
+              text: "Underdatabehandlere har bare tilgang i den grad tjenesten de leverer krever det."
+            }
+          ]
+        },
+        {
+          num: "6",
+          title: "Logging",
+          blocks: [
+            {
+              kind: "clause",
+              num: "6.1",
+              text: "Leverandøren og underdatabehandlerne logger det som trengs for drift og sikkerhet, for eksempel IP-adresse, tidspunkt og om e-post er levert. Loggene brukes bare til drift, feilsøking, å motvirke misbruk og å oppklare sikkerhetsbrudd."
+            },
+            {
+              kind: "clause",
+              num: "6.2",
+              text: "Loggene slettes automatisk etter hosting- og e-postleverandørens faste frister. Leverandøren kan likevel ta vare på logger som trengs for å oppklare et konkret sikkerhetsbrudd, så lenge det trengs."
+            }
+          ]
+        },
+        {
+          num: "7",
+          title: "Sikkerhet og avvik",
+          blocks: [
+            {
+              kind: "clause",
+              num: "7.1",
+              text: "Leverandøren har tekniske og organisatoriske sikkerhetstiltak som passer til risikoen, jf. GDPR artikkel 32. Det omfatter blant annet kryptert overføring (HTTPS), sterke passord, tofaktorautentisering for administrative tilganger der tjenesten støtter det, jevnlige sikkerhetsoppdateringer, beskyttelse av kontaktskjemaet mot misbruk og sikkerhetskopier. Leverandøren kan endre tiltakene så lenge sikkerhetsnivået ikke blir lavere."
+            },
+            {
+              kind: "clause",
+              num: "7.2",
+              text: "Leverandøren varsler Kunden uten ugrunnet opphold etter å ha blitt kjent med et brudd på personopplysningssikkerheten som gjelder Kundens opplysninger. Varselet skal ha de opplysningene Leverandøren har, slik at Kunden kan vurdere å melde fra til Datatilsynet innen 72 timer. Det er Kunden som avgjør om bruddet skal meldes til Datatilsynet og de registrerte."
+            }
+          ]
+        },
+        {
+          num: "8",
+          title: "Underdatabehandlere",
+          blocks: [
+            {
+              kind: "clause",
+              num: "8.1",
+              text: "Kunden gir en generell forhåndsgodkjenning til at Leverandøren bruker underdatabehandlere. Disse underdatabehandlerne er godkjent når avtalen signeres:"
+            },
+            {
+              kind: "def",
+              term: "Railway Corporation (USA)",
+              text: "hosting av nettsiden, logger og sikkerhetskopier. Dataene lagres i Nederland (EU)."
+            },
+            {
+              kind: "def",
+              term: "Gigahost AS (Norge)",
+              text: "e-post for henvendelser fra kontaktskjemaet, frem til overgangen til Microsoft."
+            },
+            {
+              kind: "def",
+              term: "Microsoft Ireland Operations Ltd (Irland)",
+              text: "e-post for henvendelser fra kontaktskjemaet etter overgangen. Leverandøren kan bytte fra Gigahost til Microsoft uten varsel etter punkt 8.2."
+            },
+            {
+              kind: "clause",
+              num: "8.2",
+              text: "Leverandøren varsler Kunden skriftlig minst 30 dager før en ny underdatabehandler tas i bruk eller en underdatabehandler byttes. Kunden kan innen fristen protestere skriftlig av saklige personverngrunner. Partene skal da forsøke å finne en løsning. Finner de ingen, kan Leverandøren velge å fortsette uten den nye underdatabehandleren, eller avslutte de Løpende tjenestene med 30 dagers varsel. Avslutter Leverandøren på dette grunnlaget, faller Kundens plikt til å betale for resten av Bindingstiden bort."
+            },
+            {
+              kind: "clause",
+              num: "8.3",
+              text: "Leverandøren skal pålegge underdatabehandlerne de samme personvernpliktene som følger av denne avtalen, og er ansvarlig overfor Kunden for at de oppfyller dem, jf. GDPR artikkel 28 nr. 4."
+            }
+          ]
+        },
+        {
+          num: "9",
+          title: "Overføring ut av EØS",
+          blocks: [
+            {
+              kind: "p",
+              text: "Personopplysninger kan bare overføres til land utenfor EØS når det er lovlig grunnlag for det etter GDPR kapittel V, for eksempel en beslutning om tilstrekkelig beskyttelsesnivå (blant annet EU–US Data Privacy Framework) eller EUs standard personvernbestemmelser. Railway Corporation er et amerikansk selskap, og Microsoft kan gi tilgang fra USA. Slike overføringer skjer etter EU–US Data Privacy Framework eller EUs standard personvernbestemmelser i leverandørenes egne databehandleravtaler."
+            }
+          ]
+        },
+        {
+          num: "10",
+          title: "Kontroll",
+          blocks: [
+            {
+              kind: "clause",
+              num: "10.1",
+              text: "Leverandøren gjør tilgjengelig den informasjonen Kunden trenger for å kontrollere at denne avtalen følges. Det gjøres normalt ved skriftlig redegjørelse og ved underdatabehandlernes egne sertifiseringer og rapporter."
+            },
+            {
+              kind: "clause",
+              num: "10.2",
+              text: "Krever Kunden revisjon i tillegg, skal den varsles minst 30 dager i forveien, gjennomføres av en uavhengig revisor med taushetsplikt, og skje høyst én gang per år, med mindre det har vært et sikkerhetsbrudd. Kunden dekker egne kostnader og Leverandørens tid etter timeprisen i Tjenesteavtalen."
+            }
+          ]
+        },
+        {
+          num: "11",
+          title: "Varighet, retur og sletting",
+          blocks: [
+            {
+              kind: "clause",
+              num: "11.1",
+              text: "Avtalen gjelder så lenge Leverandøren behandler personopplysninger for Kunden."
+            },
+            {
+              kind: "clause",
+              num: "11.2",
+              text: "Når Tjenesteavtalen opphører, skal Leverandøren etter Kundens valg returnere eller slette personopplysningene innen 30 dager, med mindre loven krever at de oppbevares. Har Kunden ikke valgt innen 14 dager etter opphøret, sletter Leverandøren dem. Sikkerhetskopier slettes når de roteres ut, og senest innen 90 dager. Leverandøren bekrefter slettingen skriftlig hvis Kunden ber om det."
+            }
+          ]
+        },
+        {
+          num: "12",
+          title: "Ansvar",
+          blocks: [
+            {
+              kind: "p",
+              text: "Ansvaret mellom partene følger av Tjenesteavtalen, også ansvarsbegrensningene der, så langt loven tillater det. Avtalen begrenser ikke de registrertes rettigheter etter GDPR artikkel 82."
+            }
+          ]
+        },
+        {
+          num: "13",
+          title: "Inngåelse",
+          blocks: [
+            {
+              kind: "p",
+              text: "Kunden godtar denne avtalen ved å signere Leverandørens tilbud, som viser til den. Avtalen er bindende uten signatur fra Leverandøren."
+            }
+          ]
+        }
+      ]
+    }
   },
 ];
 

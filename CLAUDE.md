@@ -63,6 +63,7 @@ The services list is no longer on the homepage (owner's request, October 2026): 
 ## Terms pages (avtalevilkår, December 2026)
 - `/avtalevilkar/[slug]/[version]` (`app/avtalevilkar/[slug]/[version]/page.tsx`, content in `content/terms.ts`), today `/avtalevilkar/nettside-og-drift/v1`. Customers reach it only through the link in the signed offer: not in the menu, footer or sitemap, `noindex, nofollow` (meta tag and `X-Robots-Tag` header in `next.config.ts`), and `/avtalevilkar` and unknown versions return 404.
 - The text is IT Kompass AS's own contract terms, published word for word from the owner's Word document; never rewrite it (`SKRIVEREGLER.md` does not apply to it). A published version never changes, because signed offers refer to it: new terms are added as a new version (`v2` …) and the old one stays.
+- The data processing agreement (databehandleravtale) is published on the same page as its own part below the terms (`appendix` in `content/terms.ts`, anchor `#databehandleravtale`). It is the owner's general DPA for all website customers: the customer's name and form recipient refer to the offer instead of fill-in fields.
 - Same layout as /personvern (contents list + sections); print hides header, footer, contents list and the chat button.
 
 ## Content rules

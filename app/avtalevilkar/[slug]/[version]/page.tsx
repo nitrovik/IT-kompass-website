@@ -5,7 +5,8 @@ import { getTerms, termsDocuments, type TermsBlock } from "@/content/terms";
 import { PageHero } from "@/components/site/page-hero";
 
 /*
-  Avtalevilkår, én fast side per versjon (/avtalevilkar/nettside-og-drift/v1).
+  Avtalevilkår, én fast side per versjon (/avtalevilkar/nettside-og-drift/v1), med
+  databehandleravtalen som egen del nederst.
   Siden er bare for kunder som får lenken i tilbudet: den står ikke i menyen eller sitemap,
   og søkemotorer bes om å ikke vise den. Ukjente adresser gir 404.
 */
@@ -70,6 +71,11 @@ export default async function TermsPage({ params }: Params) {
                   <a href={`#punkt-${section.num}`} className="link-underline text-muted hover:text-ink">{section.num}. {section.title}</a>
                 </li>
               ))}
+              {doc.appendix ? (
+                <li className="mt-2">
+                  <a href="#databehandleravtale" className="link-underline text-muted hover:text-ink">{doc.appendix.title}</a>
+                </li>
+              ) : null}
             </ol>
           </nav>
           <div className="max-w-[44rem]">
@@ -89,6 +95,20 @@ export default async function TermsPage({ params }: Params) {
                 </article>
               ))}
             </div>
+            {doc.appendix ? (
+              <section id="databehandleravtale" aria-labelledby="dba-heading" className="terms-appendix scroll-mt-28">
+                <h2 id="dba-heading" className="card-title text-[32px] text-ink">{doc.appendix.title}</h2>
+                <p className="terms-p">{doc.appendix.intro}</p>
+                <div className="mt-10 grid gap-10">
+                  {doc.appendix.sections.map((section) => (
+                    <article key={section.num} id={`dba-punkt-${section.num}`} className="scroll-mt-28">
+                      <h3 className="card-title text-[22px] text-ink">{section.num}. {section.title}</h3>
+                      {section.blocks.map((block, i) => <Block key={i} block={block} />)}
+                    </article>
+                  ))}
+                </div>
+              </section>
+            ) : null}
             <p className="mt-16 border-t border-line pt-6 text-sm text-muted">{doc.versionLabel}. Denne versjonen endres ikke.</p>
           </div>
         </div>
