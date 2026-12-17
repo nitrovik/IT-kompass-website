@@ -593,6 +593,7 @@ textarea.form-input { min-height: 150px; resize: vertical; }
 .terms-item { margin-top: 10px; padding-left: 28px; text-indent: -28px; }
 .terms-clause strong, .terms-def strong { font-weight: 650; color: var(--ink); }
 .terms-num { display: inline-block; min-width: 28px; font-weight: 650; color: var(--ink); text-indent: 0; }
+.terms-appendix { margin-top: 72px; padding-top: 48px; border-top: 1px solid var(--line); }
 @media (max-width: 760px) { .terms-meta { grid-template-columns: 1fr; } }
 @media print {
   .site-header, .site-footer, .terms-toc, #itk-chat-root, .skip-link { display: none !important; }
